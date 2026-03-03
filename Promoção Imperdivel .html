@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promoção Imperdível - Ofertas</title>
+    <style>
+        body {
+            font-family: 'Arial Black', sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* TÍTULO CHAMATIVO COM ANIMAÇÃO */
+        h1 {
+            font-size: 3.5rem;
+            text-transform: uppercase;
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 40px;
+            letter-spacing: -2px;
+            background: linear-gradient(90deg, #ff0000, #ff8a00, #ff0000);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: brilho 3s linear infinite;
+            filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.1));
+        }
+
+        @keyframes brilho {
+            to { background-position: 200% center; }
+        }
+
+        /* GRID DE PRODUTOS */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            width: 100%;
+            padding-bottom: 50px;
+        }
+
+        /* CARD DO PRODUTO */
+        .card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Estilo Padrão de Imagem */
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover; /* Corta para preencher */
+        }
+
+        /* --- AJUSTE ESPECÍFICO PARA O ITEM 4 --- */
+        .card.item-camera img {
+            object-fit: contain; /* Mostra a imagem inteira */
+            padding: 15px; /* Espaço interno */
+            background-color: #f8f8f8; /* Fundo cinza claro suave */
+            box-sizing: border-box;
+        }
+        /* ----------------------------------------- */
+
+        .content {
+            padding: 20px;
+            flex-grow: 1; /* Empurra o botão para baixo */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .content h2 {
+            font-size: 1.3rem;
+            color: #333;
+            margin: 10px 0;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .content p {
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.4;
+            height: 60px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        /* BOTÃO DE VENDA */
+        .btn-link {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #ff0000;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+            align-self: center; /* Centraliza o botão */
+        }
+
+        .btn-link:hover {
+            background-color: #cc0000;
+            transform: scale(1.05);
+        }
+
+        /* AJUSTE PARA CELULAR */
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Promoção imperdível</h1>
+
+    <div class="container">
+        
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1585238341267-1cfec2046a55?w=400" alt="Liquidificador">
+            <div class="content">
+                <h2>Liquidificador Mondial</h2>
+                <p>Potência máxima para suas receitas. Lâminas em aço inox de alta durabilidade.</p>
+                <a href="#" class="btn-link">Comprar Agora</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Headphone">
+            <div class="content">
+                <h2>Fone Bluetooth Pro</h2>
+                <p>Experiência sonora imersiva com cancelamento de ruído ativo e bateria de longa duração.</p>
+                <a href="#" class="btn-link">Comprar Agora</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Relógio">
+            <div class="content">
+                <h2>Relógio Smart Lux</h2>
+                <p>Estilo e saúde no seu pulso. Monitoramento cardíaco e notificações inteligentes.</p>
+                <a href="#" class="btn-link">Comprar Agora</a>
+            </div>
+        </div>
+
+        <div class="card item-camera">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500" alt="Câmera">
+            <div class="content">
+                <h2>Câmera Profissional 4K</h2>
+                <p>Capture momentos inesquecíveis com a melhor resolução e design clássico.</p>
+                <a href="#" class="btn-link">Comprar Agora</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400" alt="Tênis">
+            <div class="content">
+                <h2>Tênis Sport Max</h2>
+                <p>Conforto absoluto para sua caminhada ou treino pesado. Tecnologia de amortecimento.</p>
+                <a href="#" class="btn-link">Comprar Agora</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=400" alt="Notebook">
+            <div class="content">
+                <h2>Notebook Workstation</h2>
+                <p>Desempenho de elite para trabalho e estudos. Ultrafino, leve e muito potente.</p>
+                <a href="#" class="btn-link">Comprar Agora</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
